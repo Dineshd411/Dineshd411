@@ -9,7 +9,7 @@
 
 # Hi there, I'm Dinesh D 👋
 
-**`Cybersecurity Graduate | IT Hardware and Network Trainee | IT Infrastructure and SOC Analysis Enthusiast`**
+**`Cybersecurity Graduate | Technical support Engineer | IT Infrastructure and SOC Analysis Enthusiast`**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dinesh0411devendran) [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dineshsd411@gmail.com) [![Location](https://img.shields.io/badge/Tiruchirappalli%20India-FF5733?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -20,8 +20,8 @@
 ```
 Name: Dinesh D
 Education: B.E. Cyber Security — Muthayammal Engineering College (2025)
-Location: Tiruchirappalli, Tamil Nadu, India
-Currently_training_at: Vatanix Technologies Pvt. Ltd.
+Location: Bengaluru, Karnataka, India
+Currently_at: Vatanix Technologies Pvt. Ltd.
 Seeking: SOC Analyst (L1) · IT Support (L1/L2) · Network Support · IT Infrastructure
 ```
 

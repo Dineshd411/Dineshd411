@@ -51,7 +51,7 @@ I'm a **Cybersecurity graduate** passionate about building secure, resilient IT 
 
 ## 💼 Experience
 
-### 🏢 Vatanix Technologies Pvt. Ltd. — *IT Hardware & Networking Trainee*
+### 🏢 Vatanix Technologies Pvt. Ltd. — *Technical Support Engineer*
 
 `April 2026 – Present · Tiruchirappalli`
 
